@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue.js ✦ Aesthetic Tech Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Assent/styles.css">
+</head>
+<body>
+
+    <aside>
+        <div class="logo-box">
+            <img src="https://vuejs.org/images/logo.png" alt="Logo de Vue">
+            <span>vue.studio ✦</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio" class="active"><i class="fa-solid fa-sparkles"></i> Inicio</a></li>
+                <li><a href="#framework"><i class="fa-solid fa-cubes"></i> ¿Qué es Framework?</a></li>
+                <li><a href="#que-es-vue"><i class="fa-solid fa-heart"></i> ¿Qué es Vue?</a></li>
+                <li><a href="#instalacion"><i class="fa-solid fa-terminal"></i> Instalación Local</a></li>
+                <li><a href="#componentes"><i class="fa-solid fa-puzzle-piece"></i> Componentes</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <section id="inicio" class="hero">
+            <span class="badge">✦ Interactive Frontend Guide</span>
+            <h1>Aprende Vue.js con Estilo</h1>
+            <p>Una guía visual, interactiva y moderna para entender la arquitectura de Vue, sus componentes y cómo instalarlo de forma local.</p>
+        </section>
+
+        <section id="framework" class="window">
+            <div class="window-bar">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+            </div>
+            <h2 class="section-title"><i class="fa-solid fa-cubes"></i> 1. ¿Qué significa "Framework"?</h2>
+            <div class="grid-2">
+                <div>
+                    <p>Un <strong>Framework</strong> es una estructura que ya viene preparada para ayudar a programar. Tiene herramientas, reglas y funciones que facilita el trabajo.</p>
+                    <div class="analogy-card">
+                        <p>💡 <strong>La Analogía del Chasis:</strong> Imagina que vas a diseñar un auto. El framework es el chasis y el motor ya ensamblados. No necesitas reinventar la rueda; usas la base sólida y te enfocas en personalizar la carrocería, el color y la experiencia.</p>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Código en pantalla">
+                </div>
+            </div>
+        </section>
+
+        <section id="que-es-vue" class="window">
+            <div class="window-bar">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+            </div>
+            <h2 class="section-title"><i class="fa-solid fa-heart"></i> 2. ¿Qué es Vue.js?</h2>
+            <div class="grid-2">
+                <div class="image-container logo-container">
+                    <img src="https://vuejs.org/images/logo.png" alt="Logo oficial de Vue">
+                </div>
+                <div>
+                    <p><strong>Vue.js</strong> es un framework <strong>progresivo</strong> de JavaScript que sirve para crear paginas y aplicaciones web. Se usa para hacer paginas interactivas y dinamicas, es decir, que pueden cambiar lo que muestra sin que tener que recargar toda la pagina. </p>
+                    <div class="tiles-container">
+                        <div class="tile">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <h4>Progresivo</h4>
+                            <p>Se adapta según las necesidades, desde un pequeño detalle hasta una web gigante.</p>
+                        </div>
+                        <div class="tile">
+                            <i class="fa-solid fa-bolt"></i>
+                            <h4>Reactivo</h4>
+                            <p>Cuando los datos cambian, la pantalla se actualiza automáticamente sin recargar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="instalacion" class="window">
+            <div class="window-bar">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+            </div>
+            <h2 class="section-title"><i class="fa-solid fa-terminal"></i> 3. ¿Cómo crear una App en local?</h2>
+            <p>Para crear una aplicación se utiliza <strong>Node.js</strong> y herramienta como Vite.</p>
+            
+            <div class="grid-2">
+                <div>
+                    <h3>Comandos en Terminal:</h3>
+                    <div class="code-window">
+                        <span class="code-comment"># 1. Crear el proyecto en tu máquina</span><br>
+                        npm create vue@latest<br><br>
+                        <span class="code-comment"># 2. Entrar a la carpeta</span><br>
+                        cd mi-proyecto-vue<br><br>
+                        <span class="code-comment"># 3. Instalar las librerías</span><br>
+                        npm install<br><br>
+                        <span class="code-comment"># 4. Iniciar servidor local</span><br>
+                        npm run dev
+                    </div>
+                </div>
+                <div>
+                    <h3>Ventajas de la Instalación Local:</h3>
+                    <ul class="benefit-list">
+                        <li><i class="fa-solid fa-sparkles"></i> Podemos trabajar sin depender de internet. <code></code></li>
+                        <li><i class="fa-solid fa-sparkles"></i> La aplicación queda mejor organizada.</li>
+                        <li><i class="fa-solid fa-sparkles"></i> Podemos usar herramientas que hacen facil programar.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="componentes" class="window">
+            <div class="window-bar">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+            </div>
+            <h2 class="section-title"><i class="fa-solid fa-puzzle-piece"></i> 4. ¿Qué son los Componentes?</h2>
+            <div class="grid-2">
+                <div>
+                    <p>Los <strong>componentes</strong> son pequeñas partes de una pagina que podemos reutilizar. Cada archivo <code></code> agrupa su lógica, estructura y diseño en 3 partes principales:</p>
+                    <div class="code-window">
+                        <span class="code-tag">&lt;script setup&gt;</span><br>
+                        &nbsp;&nbsp;<span class="code-comment">// Es la parte donde ponemos lo que tiene que hacer. </span><br>
+                        &nbsp;&nbsp;import { ref } from 'vue';<br>
+                        &nbsp;&nbsp;const contador = ref(0);<br>
+                        <span class="code-tag">&lt;/script&gt;</span><br><br>
+                        <span class="code-tag">&lt;template&gt;</span><br>
+                        &nbsp;&nbsp;<span class="code-comment">// Es la estructura de lo que vemos en la pagina.</span><br>
+                        &nbsp;&nbsp;&lt;button @click="contador++"&gt;Clicks: {{ contador }}&lt;/button&gt;<br>
+                        <span class="code-tag">&lt;/template&gt;</span><br><br>
+                        <span class="code-tag">&lt;style scoped&gt;</span><br>
+                        &nbsp;&nbsp;<span class="code-comment">// Es el diseño como los colores, el tamaño y la apariencia.</span><br>
+                        &nbsp;&nbsp;button { background: #f472b6; color: white; }<br>
+                        <span class="code-tag">&lt;/style&gt;</span>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=800&q=80" alt="Diseño modular">
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Fuentes oficiales: <a href="https://vuejs.org/" target="_blank">vuejs.org</a> ✦ <a href="https://vue3-spanish.netlify.app/" target="_blank">vue3-spanish</a></p>
+        </footer>
+    </main>
+
+    <script src="java.js"></script>
+</body>
+</html>
